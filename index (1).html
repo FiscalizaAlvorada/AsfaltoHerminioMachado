@@ -25,7 +25,7 @@ body{margin:0;background:#141517;color:var(--ink);font:500 17px/1.5 Overpass,"Ar
 <body>
 <style>
 /* ---------- cena: céu + estrada ---------- */
-.cena{position:fixed;inset:0;overflow:hidden;perspective:520px;perspective-origin:50% 38%;z-index:0;
+.cena{position:fixed;inset:0;overflow:hidden;perspective:520px;perspective-origin:50% 38%;z-index (1):0;
   background:linear-gradient(#1b2340 0%,#3b3d6b 18%,#b0607a 30%,#f39a5b 37%,#ffd28a 39.5%,#141517 39.6%)}
 .sol{position:absolute;left:50%;top:39.5%;width:22vmin;height:22vmin;transform:translate(-50%,-60%);border-radius:50%;
   background:radial-gradient(#fff3c9,#ffc36a 55%,rgba(255,170,90,0) 70%);filter:blur(1px);opacity:.9;clip-path:inset(0 0 40% 0)}
@@ -38,7 +38,7 @@ body{margin:0;background:#141517;color:var(--ink);font:500 17px/1.5 Overpass,"Ar
 .sombra{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 55%,transparent 40%,rgba(0,0,0,.55));pointer-events:none}
 
 /* ---------- placar ---------- */
-main{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+main{position:relative;z-index (1):1;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
   text-align:center;padding:clamp(28px,5vw,64px) max(4vw,12px);gap:clamp(14px,2.4vw,26px)}
 .linha{font-weight:900;font-size:clamp(21px,3.6vw,42px);line-height:1.12;text-wrap:balance;max-width:24ch;margin:0;
   text-shadow:0 2px 0 rgba(0,0,0,.6),0 0 24px rgba(0,0,0,.6);opacity:0;animation:entra .8s ease-out forwards}
