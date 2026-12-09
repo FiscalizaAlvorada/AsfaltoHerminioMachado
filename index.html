@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asfalto novo intacto</title>
 <meta name="description" content="Contador ao vivo: há quanto tempo a rua Hermínio Machado, em Alvorada, está com o asfalto novo intacto, sem ser quebrado pela Corsan.">
-<meta name="claude:search" content="Contador ao vivo no estilo impostômetro, com dias, horas, minutos e segundos em rolos de dígitos amarelos que giram como um odômetro, sobre uma estrada de asfalto novo e liso em perspectiva, com faixas que correm, brilho passando e vapor subindo. Mostra há quanto tempo a rua Hermínio Machado está com o asfalto intacto, sem ser quebrado pela Corsan, desde 1º de dezembro de 2026. Lembra um placar de 'dias sem acidentes'.">
+<meta name="claude:search" content="Contador ao vivo no estilo impostômetro, com dias, horas, minutos e segundos em rolos de dígitos amarelos que giram como um odômetro, sobre uma estrada de asfalto novo e liso em perspectiva, com faixas que correm, brilho passando e vapor subindo. Mostra há quanto tempo a rua Hermínio Machado está com o asfalto intacto, sem ser quebrado pela Corsan, desde 1º de dezembro de 2026. Tem um botão para denunciar, com foto ou vídeo, no perfil @fiscalizaalvorada do Instagram. Lembra um placar de 'dias sem acidentes'.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;800;900&family=Overpass+Mono:wght@700&display=swap" rel="stylesheet">
@@ -63,6 +63,17 @@ main{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:c
 .sep{color:var(--y);font:900 clamp(20px,4vw,48px)/1 Overpass;align-self:center;margin-top:calc(-1 * clamp(10px,1.5vw,18px));animation:pisca 1s steps(1) infinite}
 @keyframes pisca{50%{opacity:.25}}
 .desde{color:var(--muted);font-size:15px;margin:0;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.denuncia{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:clamp(4px,1.5vw,14px);opacity:0;animation:entra .8s .9s ease-out forwards}
+.denuncia p{margin:0;font-weight:800;font-size:clamp(16px,2vw,20px);text-shadow:0 2px 8px rgba(0,0,0,.8);text-wrap:balance}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:999px;background:var(--y);color:#141517;
+  font:900 clamp(16px,1.8vw,19px)/1.1 Overpass,sans-serif;text-decoration:none;box-shadow:0 6px 0 #a07a00,0 14px 28px rgba(0,0,0,.5);
+  transition:transform .15s,box-shadow .15s;animation:chama 2.4s 2s ease-in-out infinite}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #a07a00,0 6px 14px rgba(0,0,0,.5)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.btn svg{width:22px;height:22px;flex:none}
+@keyframes chama{0%,80%,100%{scale:1}88%{scale:1.06}}
+.denuncia small{color:var(--muted);font-size:14px;text-shadow:0 1px 6px rgba(0,0,0,.8)}
 @media(max-width:600px){.painel{flex-wrap:wrap;row-gap:14px}.grupo.dias{flex-basis:100%}.sep.d1{display:none}}
 </style>
 <div class="cena" aria-hidden="true">
@@ -100,6 +111,14 @@ main{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:c
   </div>
   <p class="linha b">sem que a Corsan estrague o asfalto novo.</p>
   <p class="desde">Asfaltada em 1º de dezembro de 2026 · Alvorada, RS</p>
+  <div class="denuncia">
+    <p>Viu a Corsan quebrando o asfalto? Denuncie!</p>
+    <a class="btn" href="https://www.instagram.com/fiscalizaalvorada/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+      Mande foto ou vídeo para @fiscalizaalvorada
+    </a>
+    <small>no Instagram</small>
+  </div>
 </main>
 <script>
 {
